@@ -5,5 +5,6 @@
 
 1. data: 
 >  array(numpy) + index = Series(pandas)
+
 >  Series(pandas) + Series(pandas) = DataFrame(pandas)
 
